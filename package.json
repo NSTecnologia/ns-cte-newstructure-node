@@ -1,0 +1,22 @@
+{
+  "name": "ns-cte-node",
+  "version": "1.0.6",
+  "description": "Biblioteca em Node.js para emissão de CTe em comunicação com a API da NS Tecnologia",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NSTecnologia/ns-cte-node.git"
+  },
+  "author": "Integração @ NS Tecnologia",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NSTecnologia/ns-cte-node/issues"
+  },
+  "homepage": "https://github.com/NSTecnologia/ns-cte-node#readme",
+  "dependencies": {
+    "axios": "^0.22.0"
+  }
+}

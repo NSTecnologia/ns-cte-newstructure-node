@@ -1,0 +1,184 @@
+{
+    "CTe": {
+        "versao": "4.00",
+        "infCte": {
+            "versao": "4.00",
+            "ide": {
+                "cUF": "43",
+                "cCT": "00002807",
+                "CFOP": "6353",
+                "natOp": "SERVICO DE TRANSPORTE",
+                "mod": "57",
+                "serie": "99",
+                "nCT": "113",
+                "dhEmi": "2026-04-15T17:13:00-03:00",
+                "tpImp": "1",
+                "tpEmis": "1",
+                "cDV": "4",
+                "tpAmb": "2",
+                "tpCTe": "0",
+                "procEmi": "0",
+                "verProc": "1.02|NS_API",
+                "cMunEnv": "4308607",
+                "xMunEnv": "GARIBALDI",
+                "UFEnv": "RS",
+                "modal": "01",
+                "tpServ": "0",
+                "cMunIni": "4302105",
+                "xMunIni": "BENTO GONCALVES",
+                "UFIni": "RS",
+                "cMunFim": "2800605",
+                "xMunFim": "BARRA DOS COQUEIROS",
+                "UFFim": "SE",
+                "retira": "1",
+                "indIEToma": "1",
+                "toma3": {
+                    "toma": "3"
+                }
+            },
+            "emit": {
+                "CNPJ": "07364617000135",
+                "IE": "0170108708",
+                "xNome": "CTE EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL",
+                "xFant": "teste",
+                "enderEmit": {
+                    "xLgr": "ANTONIO DURO",
+                    "nro": "870",
+                    "xBairro": "CENTRO",
+                    "cMun": "4303509",
+                    "xMun": "CAMAQUA",
+                    "CEP": "96180000",
+                    "UF": "RS",
+                    "fone": "5136712053"
+                },
+                "CRT": "1",
+                "email": "andriel.silva@nstecnologia.com.br"
+            },
+            "rem": {
+                "CNPJ": "46028383000107",
+                "IE": "00000006311202",
+                "xNome": "CTE EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL",
+                "fone": "005434552000",
+                "enderReme": {
+                    "xLgr": "Avenida Prefeito Chiquilito Erse",
+                    "nro": "5475",
+                    "xBairro": "Nova Esperança",
+                    "cMun": "1100205",
+                    "xMun": "Porto Velho",
+                    "CEP": "76822146",
+                    "UF": "RO",
+                    "cPais": "1058",
+                    "xPais": "BRASIL"
+                },
+                "email": "andriel.silva@nstecnologia.com.br"
+            },
+            "dest": {
+                "CNPJ": "46028383000107",
+                "IE": "00000006311202",
+                "xNome": "CTE EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL",
+                "enderDest": {
+                    "xLgr": "Avenida Prefeito Chiquilito Erse",
+                    "nro": "5475",
+                    "xBairro": "Nova Esperança",
+                    "cMun": "1100205",
+                    "xMun": "Porto Velho",
+                    "CEP": "76822146",
+                    "UF": "RO",
+                    "cPais": "1058",
+                    "xPais": "BRASIL"
+                },
+                "email": "andriel.silva@nstecnologia.com.br"
+            },
+            "exped": {
+                "CNPJ": "46028383000107",
+                "IE": "00000006311202",
+                "xNome": "CTE EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL",
+                "enderExped": {
+                    "xLgr": "Avenida Prefeito Chiquilito Erse",
+                    "nro": "5475",
+                    "xBairro": "Nova Esperança",
+                    "cMun": "1100205",
+                    "xMun": "Porto Velho",
+                    "CEP": "76822146",
+                    "UF": "RO",
+                    "cPais": "1058",
+                    "xPais": "BRASIL"
+                }
+            },
+            "receb": {
+                "CNPJ": "46028383000107",
+                "IE": "00000006311202",
+                "xNome": "CTE EMITIDO EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL",
+                "enderReceb": {
+                    "xLgr": "Avenida Prefeito Chiquilito Erse",
+                    "nro": "5475",
+                    "xBairro": "Nova Esperança",
+                    "cMun": "1100205",
+                    "xMun": "Porto Velho",
+                    "CEP": "76822146",
+                    "UF": "RO",
+                    "cPais": "1058",
+                    "xPais": "BRASIL"
+                }
+            },
+            "vPrest": {
+                "vTPrest": "164.74",
+                "vRec": "164.74",
+                "Comp": [
+                    {
+                        "xNome": "PESO",
+                        "vComp": "304.00"
+                    },
+                    {
+                        "xNome": "SEC/CAT",
+                        "vComp": "34.34"
+                    },
+                    {
+                        "xNome": "ADVALOR",
+                        "vComp": "5.00"
+                    },
+                    {
+                        "xNome": "PEDAGIO",
+                        "vComp": "4.31"
+                    }
+                ]
+            },
+            "imp": {
+                "ICMS": {
+                    "ICMS90": {
+                        "CST": "90",
+                        "pRedBC": "1.00",
+                        "vBC": "164.74",
+                        "pICMS": "1.00",
+                        "vICMS": "1.64",
+                        "vICMSDeson": "1.00",
+                        "cBenef": "123456"
+                    }
+                }
+            },
+            "infCTeNorm": {
+                "infCarga": {
+                    "vCarga": "1627.47",
+                    "proPred": "VINHOS",
+                    "xOutCat": "VINHOS",
+                    "infQ": {
+                        "cUnid": "03",
+                        "tpMed": "PESO BRUTO",
+                        "qCarga": "30.0000"
+                    }
+                },
+                "infDoc": {
+                    "infNFe": {
+                        "chave": "43260207364617000135550670000000941847559300"
+                    }
+                }
+            }
+        }
+    },
+    "infModal": {
+        "versaoModal": "4.00",
+        "rodo": {
+          "RNTRC": "09549369"
+        }
+      }
+}
